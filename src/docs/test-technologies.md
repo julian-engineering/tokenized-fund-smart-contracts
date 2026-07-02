@@ -1,5 +1,10 @@
 # Test Technologies
 
+ - **Blockscout (Local Blockchain Explorer):**
+   - Provides a web UI for inspecting transactions, blocks, contract events, and addresses on your local Hardhat node.
+   - Useful for debugging, integration testing, and verifying event emission during development.
+   - Can be connected to Hardhat node at http://127.0.0.1:8545 for full-featured local exploration.
+
 This project uses the following technologies for smart contract testing:
 
 - **TypeScript (TS):**

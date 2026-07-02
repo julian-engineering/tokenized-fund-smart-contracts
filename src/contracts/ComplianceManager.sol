@@ -54,6 +54,10 @@ contract ComplianceManager is Ownable {
         maxHoldingLimit = limit;
     }
 
+    function getMaxHoldingLimit() external view returns (uint256) {
+        return maxHoldingLimit;
+    }
+
     function checkHoldingLimit(address investor, uint256 amount) public view returns (bool) {
         if (maxHoldingLimit == 0) return true;
         uint256 balance = IERC20(msg.sender).balanceOf(investor);
